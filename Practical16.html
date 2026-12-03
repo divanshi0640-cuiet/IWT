@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Pseudo Classes and Elements</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff5ef;
+            color: #49352d;
+            padding: 30px;
+        }
+        .container {
+            background-color: #ffffff;
+            width: 70%;
+            margin: auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px #ead5c9;
+        }
+        h1 {
+            text-align: center;
+            color: #b7654b;
+        }
+        h2 {
+            color: #bd795e;
+            border-bottom: 2px solid #f0d5c8;
+            padding-bottom: 8px;
+        }
+        /* Hover pseudo-class */
+        button:hover {
+            background-color: #9e503b;
+            transform: scale(1.05);
+        }
+        button {
+            background-color: #c8795d;
+            color: white;
+            padding: 12px 22px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        /* Active pseudo-class */
+        button:active {
+            background-color: #783b2c;
+        }
+        /* Focus pseudo-class */
+        input:focus {
+            outline: 2px solid #c8795d;
+            background-color: #fff0e8;
+        }
+        input {
+            padding: 10px;
+            border: 1px solid #d9b7a8;
+            border-radius: 6px;
+        }
+        /* First-letter pseudo-element */
+        .letter::first-letter {
+            font-size: 30px;
+            color: #c8795d;
+            font-weight: bold;
+        }
+        /* First-line pseudo-element */
+        .line::first-line {
+            color: #b7654b;
+            font-weight: bold;
+        }
+        /* Before pseudo-element */
+        .before::before {
+            content: "★ ";
+            color: #d69b43;
+        }
+        /* After pseudo-element */
+        .after::after {
+            content: " ✓";
+            color: #65946b;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>CSS Pseudo-Classes and Elements</h1>
+        <h2>1. Hover Effect</h2>
+        <p>Move your mouse over the button.</p>
+        <button>Explore More</button>
+        <h2>2. Active Effect</h2>
+        <p>Click and hold the button to see the active effect.</p>
+        <button>Click Me</button>
+        <h2>3. Focus Effect</h2>
+        <p>Click inside the input box.</p>
+        <input type="text" placeholder="Enter your name">
+        <h2>4. First Letter</h2>
+        <p class="letter">
+            CSS helps us design beautiful and attractive webpages.
+        </p>
+        <h2>5. First Line</h2>
+        <p class="line">
+            Welcome to the world of web designing.
+            CSS makes webpages more interesting and interactive.
+        </p>
+        <h2>6. Before and After</h2>
+        <p class="before">This text uses the before pseudo-element.</p>
+        <p class="after">This text uses the after pseudo-element.</p>
+    </div>
+</body>
+</html>
