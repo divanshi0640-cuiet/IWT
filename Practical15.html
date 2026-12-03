@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive News Portal</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+        header {
+            background-color: navy;
+            color: white;
+            padding: 2vh;
+            text-align: center;
+        }
+        nav {
+            background-color: black;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        .container {
+            display: flex;
+            width: 90%;
+            margin: auto;
+            gap: 20px;
+        }
+        .news {
+            background-color: white;
+            padding: 20px;
+            margin-top: 20px;
+            flex: 1;
+        }
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+            nav {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 6vw;
+            }
+            .news {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Daily News Portal</h1>
+    </header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">National</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+    </nav>
+    <div class="container">
+        <div class="news">
+            <h2>Technology News</h2>
+            <p>Latest updates in technology.</p>
+        </div>
+        <div class="news">
+            <h2>Sports News</h2>
+            <p>Latest sports updates.</p>
+        </div>
+        <div class="news">
+            <h2>National News</h2>
+            <p>Latest national updates.</p>
+        </div>
+    </div>
+</body>
+</html>
