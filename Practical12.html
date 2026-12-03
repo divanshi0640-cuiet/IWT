@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f1ff;
+            margin: 0;
+            padding: 30px;
+            color: #30264a;
+        }
+        h1 {
+            text-align: center;
+            color: #6040a5;
+        }
+        .container {
+            background-color: white;
+            width: 70%;
+            margin: auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #d8cbea;
+        }
+        p {
+            font-size: 16px;
+            color: #665b78;
+        }
+        .highlight {
+            background-color: #eee6ff;
+            color: #7048b8;
+            padding: 10px;
+            border-left: 4px solid #8b68ce;
+        }
+        #special {
+            color: #b05283;
+            font-weight: bold;
+        }
+        h2, h3 {
+            color: #8060b5;
+        }
+        .parent {
+            color: #6040a5;
+            font-weight: bold;
+        }
+        .child {
+            font-weight: normal;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Selectors and Inheritance</h1>
+    <div class="container">
+        <h2>1. Element Selector</h2>
+        <p>This paragraph is styled using an element selector.</p>
+        <h2>2. Class Selector</h2>
+        <p class="highlight">
+            This paragraph uses a class selector.
+        </p>
+        <h2>3. ID Selector</h2>
+        <p id="special">
+            This paragraph uses an ID selector.
+        </p>
+        <h2>4. Group Selector</h2>
+        <h3>CSS makes webpages attractive.</h3>
+        <h2>5. Inheritance</h2>
+        <div class="parent">
+            This is the parent element.
+            <p class="child">
+                This is the child element. It inherits the text color
+                from its parent.
+            </p>
+        </div>
+    </div>
+</body>
+</html>
