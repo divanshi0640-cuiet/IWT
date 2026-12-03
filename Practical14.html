@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Menu</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #fff3e0;
+            text-align: center;
+        }
+        h1 {
+            color: brown;
+        }
+        .menu {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+        .item {
+            background-color: white;
+            width: 200px;
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid gray;
+            flex: 1 1 200px;
+        }
+        .item img {
+            width: 150px;
+            height: 120px;
+        }
+        .item h2 {
+            color: brown;
+        }
+        @media (max-width: 600px) {
+            .menu {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Our Food Menu</h1>
+    <div class="menu">
+        <div class="item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXgnS0KlA0Vj6J1LoAXeDQbctSSt5WxK181-FXLgnoQQ&s=10" alt="Pizza">
+            <h2>Pizza</h2>
+            <p>Price: Rs. 200</p>
+        </div>
+        <div class="item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvf9azpzeu1kcU-uhtTn7oyxRN-1bo0o7Kfwiz9-rryw&s=10" alt="Burger">
+            <h2>Burger</h2>
+            <p>Price: Rs. 100</p>
+        </div>
+        <div class="item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlclysgvlBxOSHCKHVxGDfIg-brdAMFSwA47Vcxy4O6Q&s=10" alt="Pasta">
+            <h2>Pasta</h2>
+            <p>Price: Rs. 150</p>
+        </div>
+    </div>
+</body>
+</html>
