@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Transform, Transition and Animation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eff7f2;
+            color: #344b3d;
+            margin: 0;
+            padding: 30px;
+        }
+        .container {
+            background-color: white;
+            width: 75%;
+            margin: auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px #d2e4d8;
+        }
+        h1 {
+            text-align: center;
+            color: #47785b;
+        }
+        h2 {
+            color: #5c8c6d;
+            border-bottom: 2px solid #dcece1;
+            padding-bottom: 8px;
+        }
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: #8fbea0;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 12px;
+            margin: 25px;
+        }
+        /* Scale Transform */
+        .scale:hover {
+            transform: scale(1.2);
+        }
+        /* Rotate Transform */
+        .rotate:hover {
+            transform: rotate(15deg);
+        }
+        /* Translate Transform */
+        .translate:hover {
+            transform: translate(30px, 0);
+        }
+        /* Transition */
+        .transition {
+            background-color: #6c9e7d;
+            transition: all 0.5s ease;
+        }
+        .transition:hover {
+            background-color: #416b50;
+            transform: scale(1.1);
+        }
+        /* Animation */
+        .animate {
+            animation: move 3s infinite alternate;
+        }
+        @keyframes move {
+            from {
+                transform: translateX(0);
+                background-color: #8fbea0;
+            }
+            to {
+                transform: translateX(150px);
+                background-color: #47785b;
+            }
+        }
+        p {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>CSS Transform, Transition and Animation</h1>
+        <h2>1. Scale Transform</h2>
+        <p>Hover over the box to increase its size.</p>
+        <div class="box scale">Scale</div>
+        <h2>2. Rotate Transform</h2>
+        <p>Hover over the box to rotate it.</p>
+        <div class="box rotate">Rotate</div>
+        <h2>3. Translate Transform</h2>
+        <p>Hover over the box to move it horizontally.</p>
+        <div class="box translate">Move</div>
+        <h2>4. CSS Transition</h2>
+        <p>Hover over the box to see a smooth colour and size change.</p>
+        <div class="box transition">Transition</div>
+        <h2>5. CSS Animation</h2>
+        <p>The box moves automatically from left to right.</p>
+        <div class="box animate">Animate</div>
+    </div>
+</body>
+</html>
